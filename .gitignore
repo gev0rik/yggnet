@@ -1,0 +1,13 @@
+# build artifacts
+/yggnet
+dist/
+
+# runtime configs and keys - never commit these
+node.json
+node.json.bak
+*.key
+*.pem
+
+# logs and scratch
+*.log
+nohup.out
